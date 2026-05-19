@@ -1,0 +1,11 @@
+GRU | threshold=(0.5, 1.1, 1.0) | F1=0.4793
+
+              precision    recall  f1-score   support
+
+   Lurus (0)     0.7892    0.5069    0.6173      1093
+    Kiri (1)     0.2295    0.6057    0.3329       454
+   Kanan (2)     0.6381    0.3946    0.4876       925
+
+    accuracy                         0.4830      2472
+   macro avg     0.5523    0.5024    0.4793      2472
+weighted avg     0.6299    0.4830    0.5165      2472

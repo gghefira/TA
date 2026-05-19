@@ -1,0 +1,38 @@
+{
+  "version": "v4",
+  "dataset": "final_dataset_v4.csv",
+  "input_size": 5,
+  "hidden1": 64,
+  "hidden2": 32,
+  "num_classes": 3,
+  "dropout": 0.4,
+  "n_timesteps": 45,
+  "feature_order": [
+    "offset_normalized",
+    "velocity",
+    "acceleration",
+    "lane_width_px",
+    "longitudinal_distance_m"
+  ],
+  "label_map": {
+    "0": "Lurus",
+    "1": "Pindah Kiri",
+    "2": "Pindah Kanan"
+  },
+  "best_threshold": [
+    0.5,
+    1.1,
+    1.0
+  ],
+  "focal_gamma": 2.0,
+  "alpha": [
+    0.2,
+    2.5,
+    1.1
+  ],
+  "epochs_ran": 44,
+  "best_val_f1": 0.422,
+  "test_accuracy": 0.5364,
+  "test_macro_f1": 0.5223,
+  "saved_at": "2026-04-27T08:33:15.318934"
+}

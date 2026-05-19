@@ -1,0 +1,30 @@
+{
+  "model_name": "LSTM",
+  "architecture": "Unidirectional 2-layer LSTM",
+  "input_size": 5,
+  "hidden1": 96,
+  "hidden2": 48,
+  "num_classes": 3,
+  "dropout": 0.4,
+  "n_timesteps": 45,
+  "feature_order": [
+    "offset_normalized",
+    "velocity",
+    "acceleration",
+    "lane_width_px",
+    "longitudinal_distance_m"
+  ],
+  "n_params": 76387,
+  "epochs_ran": 50,
+  "train_time_s": 232.5,
+  "best_val_f1": 0.2802,
+  "test_f1_default": 0.2803,
+  "best_threshold": [
+    0.5,
+    1.1,
+    1.0
+  ],
+  "test_f1_tuned": 0.4162,
+  "test_acc_tuned": 0.4284,
+  "saved_at": "2026-04-26T16:12:56.989865"
+}

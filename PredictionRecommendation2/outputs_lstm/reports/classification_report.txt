@@ -1,0 +1,11 @@
+LSTM | threshold=(0.5, 1.1, 1.0) | F1=0.4162
+
+              precision    recall  f1-score   support
+
+   Lurus (0)     0.8663    0.4565    0.5980      1093
+    Kiri (1)     0.2400    0.8965    0.3786       454
+   Kanan (2)     0.7650    0.1654    0.2720       925
+
+    accuracy                         0.4284      2472
+   macro avg     0.6238    0.5061    0.4162      2472
+weighted avg     0.7134    0.4284    0.4357      2472

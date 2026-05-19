@@ -1,0 +1,12 @@
+v4 | Dataset: final_dataset_v2.csv
+Acc: 0.4159 | Macro F1: 0.4177
+
+              precision    recall  f1-score   support
+
+   Lurus (0)     0.9366    0.2434    0.3863      1093
+    Kiri (1)     0.2184    0.6916    0.3319       454
+   Kanan (2)     0.5973    0.4843    0.5349       925
+
+    accuracy                         0.4159      2472
+   macro avg     0.5841    0.4731    0.4177      2472
+weighted avg     0.6777    0.4159    0.4319      2472

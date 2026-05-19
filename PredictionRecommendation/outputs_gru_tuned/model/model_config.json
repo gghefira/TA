@@ -1,0 +1,30 @@
+{
+  "model_name": "GRU",
+  "architecture": "Bidirectional 2-layer GRU (tuned)",
+  "input_size": 5,
+  "hidden1": 80,
+  "hidden2": 40,
+  "num_classes": 3,
+  "dropout": 0.4,
+  "n_timesteps": 45,
+  "feature_order": [
+    "offset_normalized",
+    "velocity",
+    "acceleration",
+    "lane_width_px",
+    "longitudinal_distance_m"
+  ],
+  "n_params": 103331,
+  "epochs_ran": 43,
+  "train_time_s": 593.7,
+  "best_val_f1": 0.3159,
+  "test_f1_default": 0.3181,
+  "best_threshold": [
+    0.5,
+    1.1,
+    1.0
+  ],
+  "test_f1_tuned": 0.4793,
+  "test_acc_tuned": 0.483,
+  "saved_at": "2026-04-27T19:47:53.433619"
+}
